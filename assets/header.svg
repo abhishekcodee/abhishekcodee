@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="320" viewBox="0 0 1200 320">
+<defs>
+ <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#0d1117"/><stop offset="1" stop-color="#111a2e"/></linearGradient>
+ <linearGradient id="ac" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#2f81f7"/><stop offset="1" stop-color="#8957e5"/></linearGradient>
+ <pattern id="grid" width="32" height="32" patternUnits="userSpaceOnUse"><path d="M32 0H0V32" fill="none" stroke="#ffffff" stroke-opacity="0.035"/></pattern>
+ <radialGradient id="glow" cx="0.85" cy="0.2" r="0.6"><stop offset="0" stop-color="#8957e5" stop-opacity="0.28"/><stop offset="1" stop-color="#8957e5" stop-opacity="0"/></radialGradient>
+ <clipPath id="r"><rect width="1200" height="320" rx="16"/></clipPath>
+</defs>
+<g clip-path="url(#r)">
+ <rect width="1200" height="320" fill="url(#bg)"/>
+ <rect width="1200" height="320" fill="url(#grid)"/>
+ <rect width="1200" height="320" fill="url(#glow)"/>
+ <rect x="0" y="0" width="1200" height="4" fill="url(#ac)"/>
+</g>
+<rect x="0.5" y="0.5" width="1199" height="319" rx="16" fill="none" stroke="#30363d"/>
+<g font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, Helvetica, Arial, sans-serif">
+ <text x="72" y="96" fill="#2f81f7" font-size="18" font-weight="600" letter-spacing="3">HELLO, I'M</text>
+ <text x="70" y="160" fill="#e6edf3" font-size="60" font-weight="700">Abhishek Upadhyay</text>
+ <rect x="72" y="182" width="64" height="4" rx="2" fill="url(#ac)"/>
+ <text x="72" y="226" fill="#e6edf3" font-size="24" font-weight="500">Full Stack Developer</text>
+ <text x="72" y="262" fill="#8b949e" font-size="18">Web Applications  ·  Dashboards  ·  Automation  ·  Mumbai, India</text>
+</g>
+<g transform="translate(905 70)" font-family="'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="15">
+ <rect width="230" height="180" rx="12" fill="#0d1117" fill-opacity="0.85" stroke="#30363d"/>
+ <circle cx="20" cy="20" r="5" fill="#ff5f57"/><circle cx="38" cy="20" r="5" fill="#febc2e"/><circle cx="56" cy="20" r="5" fill="#28c840"/>
+ <text x="20" y="62" fill="#8957e5">const</text><text x="72" y="62" fill="#e6edf3">stack = [</text>
+ <text x="40" y="88" fill="#a5d6ff">"Python",</text>
+ <text x="40" y="110" fill="#a5d6ff">"PHP",</text>
+ <text x="40" y="132" fill="#a5d6ff">"JavaScript",</text>
+ <text x="40" y="154" fill="#a5d6ff">"TypeScript"</text>
+ <text x="20" y="172" fill="#e6edf3">];</text>
+</g>
+</svg>
