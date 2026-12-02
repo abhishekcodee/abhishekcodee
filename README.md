@@ -28,16 +28,53 @@ long-term maintainability.
 
 <img src="./assets/title-projects.svg" width="100%" alt="Featured Projects" />
 
-<div align="center">
-  <a href="https://github.com/abhishekcodee/HRMS"><img src="./assets/card-hrms.svg" width="49%" alt="HRMS" /></a>
-  <a href="https://github.com/abhishekcodee/Fixflow"><img src="./assets/card-fixflow.svg" width="49%" alt="FixFlow" /></a>
-  <a href="https://github.com/abhishekcodee/Grocery-ERP"><img src="./assets/card-grocery.svg" width="49%" alt="Grocery ERP" /></a>
-  <a href="https://github.com/abhishekcodee/Prayas-Website-with-portals"><img src="./assets/card-prayas.svg" width="49%" alt="Prayas Website and Portals" /></a>
-  <a href="https://github.com/abhishekcodee/Engineering-Intelligence-Platform"><img src="./assets/card-eip.svg" width="49%" alt="Engineering Intelligence Platform" /></a>
-  <a href="https://github.com/abhishekcodee/RepoReady-Rebuildability-Checker-for-Developers"><img src="./assets/card-repoready.svg" width="49%" alt="RepoReady" /></a>
-  <a href="https://github.com/abhishekcodee/waterConjumptionReports"><img src="./assets/card-water.svg" width="49%" alt="Water Consumption Reports" /></a>
-  <a href="https://github.com/abhishekcodee/pf_Reports"><img src="./assets/card-pf.svg" width="49%" alt="PF Reports" /></a>
-</div>
+<table>
+  <tr>
+    <td width="50%" align="center">
+      <a href="https://github.com/abhishekcodee/Engineering-Intelligence-Platform"><img src="./assets/card-eip.svg" width="100%" alt="Engineering Intelligence Platform" /></a>
+      <a href="https://abhishekcodee.github.io/Engineering-Intelligence-Platform/"><img src="./assets/btn-live.svg" height="52" alt="Live Demo" /></a>
+      <a href="https://github.com/abhishekcodee/Engineering-Intelligence-Platform"><img src="./assets/btn-code.svg" height="52" alt="Source Code" /></a>
+    </td>
+    <td width="50%" align="center">
+      <a href="https://github.com/abhishekcodee/Fixflow"><img src="./assets/card-fixflow.svg" width="100%" alt="FixFlow" /></a>
+      <a href="https://fixflow-bdhv.vercel.app"><img src="./assets/btn-live.svg" height="52" alt="Live Demo" /></a>
+      <a href="https://github.com/abhishekcodee/Fixflow"><img src="./assets/btn-code.svg" height="52" alt="Source Code" /></a>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" align="center">
+      <a href="https://github.com/abhishekcodee/Grocery-ERP"><img src="./assets/card-grocery.svg" width="100%" alt="Grocery ERP" /></a>
+      <a href="https://grocery-erp.amanupadhyay2030.workers.dev"><img src="./assets/btn-live.svg" height="52" alt="Live Demo" /></a>
+      <a href="https://github.com/abhishekcodee/Grocery-ERP"><img src="./assets/btn-code.svg" height="52" alt="Source Code" /></a>
+    </td>
+    <td width="50%" align="center">
+      <a href="https://github.com/abhishekcodee/Prayas-Website-with-portals"><img src="./assets/card-prayas.svg" width="100%" alt="Prayas Website and Portals" /></a>
+      <a href="https://pp-azure-psi.vercel.app"><img src="./assets/btn-live.svg" height="52" alt="Live Demo" /></a>
+      <a href="https://github.com/abhishekcodee/Prayas-Website-with-portals"><img src="./assets/btn-code.svg" height="52" alt="Source Code" /></a>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" align="center">
+      <a href="https://github.com/abhishekcodee/RepoReady-Rebuildability-Checker-for-Developers"><img src="./assets/card-repoready.svg" width="100%" alt="RepoReady" /></a>
+      <a href="https://repo-ready-rebuildability-checker-f.vercel.app"><img src="./assets/btn-live.svg" height="52" alt="Live Demo" /></a>
+      <a href="https://github.com/abhishekcodee/RepoReady-Rebuildability-Checker-for-Developers"><img src="./assets/btn-code.svg" height="52" alt="Source Code" /></a>
+    </td>
+    <td width="50%" align="center">
+      <a href="https://github.com/abhishekcodee/HRMS"><img src="./assets/card-hrms.svg" width="100%" alt="HRMS" /></a>
+      <a href="https://github.com/abhishekcodee/HRMS"><img src="./assets/btn-code.svg" height="52" alt="Source Code" /></a>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" align="center">
+      <a href="https://github.com/abhishekcodee/waterConjumptionReports"><img src="./assets/card-water.svg" width="100%" alt="Water Consumption Reports" /></a>
+      <a href="https://github.com/abhishekcodee/waterConjumptionReports"><img src="./assets/btn-code.svg" height="52" alt="Source Code" /></a>
+    </td>
+    <td width="50%" align="center">
+      <a href="https://github.com/abhishekcodee/pf_Reports"><img src="./assets/card-pf.svg" width="100%" alt="PF Reports" /></a>
+      <a href="https://github.com/abhishekcodee/pf_Reports"><img src="./assets/btn-code.svg" height="52" alt="Source Code" /></a>
+    </td>
+  </tr>
+</table>
 
 <br/>
 

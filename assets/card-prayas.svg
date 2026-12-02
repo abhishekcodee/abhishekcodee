@@ -7,6 +7,6 @@
 <g transform="translate(28 34)" fill="none" stroke="#8b949e" stroke-width="1.6" stroke-linejoin="round"><path d="M2 2h12v16H2z M5 6h6 M5 10h6 M5 14h4"/></g>
 <text x="54" y="50" fill="#2f81f7" font-size="23" font-weight="700">Prayas Website &amp; Portals</text>
 <text x="28" y="108" fill="#8b949e" font-size="18">Multi-page website with student</text><text x="28" y="135" fill="#8b949e" font-size="18">and industry manpower portals.</text>
+<g transform="translate(482 28)"><rect width="70" height="28" rx="14" fill="#238636" fill-opacity="0.18" stroke="#2ea043"/><circle cx="18" cy="14" r="4.5" fill="#3fb950"/><text x="28" y="19.5" fill="#3fb950" font-size="13" font-weight="700" letter-spacing="1">LIVE</text></g>
 <circle cx="34" cy="168" r="6" fill="#777bb4"/><text x="48" y="173" fill="#e6edf3" font-size="16">PHP</text>
-<text x="552" y="173" fill="#8b949e" font-size="16" text-anchor="end">Repository  →</text>
 </g></svg>
