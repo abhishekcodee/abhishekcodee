@@ -33,7 +33,6 @@ long-term maintainability.
   <a href="https://github.com/abhishekcodee/RepoReady-Rebuildability-Checker-for-Developers"><img src="./assets/card-repoready.svg" width="49%" alt="RepoReady" /></a>
   <a href="https://github.com/abhishekcodee/waterConjumptionReports"><img src="./assets/card-water.svg" width="49%" alt="Water Consumption Reports" /></a>
   <a href="https://github.com/abhishekcodee/pf_Reports"><img src="./assets/card-pf.svg" width="49%" alt="PF Reports" /></a>
-  <a href="https://my-portfolio-eta-three-fl0ewnd99g.vercel.app/"><img src="./assets/card-portfolio.svg" width="49%" alt="Personal Portfolio" /></a>
 </div>
 
 <br/>
