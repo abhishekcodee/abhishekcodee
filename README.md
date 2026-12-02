@@ -29,6 +29,10 @@ long-term maintainability.
 <img src="./assets/title-projects.svg" width="100%" alt="Featured Projects" />
 
 <div align="center">
+  <a href="https://github.com/abhishekcodee/HRMS"><img src="./assets/card-hrms.svg" width="49%" alt="HRMS" /></a>
+  <a href="https://github.com/abhishekcodee/Fixflow"><img src="./assets/card-fixflow.svg" width="49%" alt="FixFlow" /></a>
+  <a href="https://github.com/abhishekcodee/Grocery-ERP"><img src="./assets/card-grocery.svg" width="49%" alt="Grocery ERP" /></a>
+  <a href="https://github.com/abhishekcodee/Prayas-Website-with-portals"><img src="./assets/card-prayas.svg" width="49%" alt="Prayas Website and Portals" /></a>
   <a href="https://github.com/abhishekcodee/Engineering-Intelligence-Platform"><img src="./assets/card-eip.svg" width="49%" alt="Engineering Intelligence Platform" /></a>
   <a href="https://github.com/abhishekcodee/RepoReady-Rebuildability-Checker-for-Developers"><img src="./assets/card-repoready.svg" width="49%" alt="RepoReady" /></a>
   <a href="https://github.com/abhishekcodee/waterConjumptionReports"><img src="./assets/card-water.svg" width="49%" alt="Water Consumption Reports" /></a>
