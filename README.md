@@ -50,6 +50,6 @@ dashboards, APIs and automation. I would be glad to hear about your project.
 &nbsp;
 <a href="https://www.linkedin.com/in/abhishek-upadhyay-a20617376/"><img src="./assets/btn-linkedin.svg" height="44" alt="LinkedIn" /></a>
 &nbsp;
-<a href="https://my-portfolio-eta-three-fl0ewnd99g.vercel.app/"><img src="./assets/btn-portfolio.svg" height="44" alt="Portfolio" /></a>
+<a href="https://abhishekcodee.github.io/abhi-portfolio/"><img src="./assets/btn-portfolio.svg" height="44" alt="Portfolio" /></a>
 
 </div>
